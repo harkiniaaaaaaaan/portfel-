@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komiljonov Otabek | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <div class="logo">◈ OTABEK</div>
+        <ul class="nav-links">
+            <li><a href="#home">Bosh sahifa</a></li>
+            <li><a href="#projects">Loyihalar</a></li>
+            <li><a href="#skills">Ko'nikmalar</a></li>
+            <li><a href="#contact">Aloqa</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main>
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>
+                <span class="name">Komiljonov Otabek</span><br>
+                <span class="highlight">Front-End Dasturchi</span>
+            </h1>
+            <p>AI Bilan Professional Darajada Ishlab Sizning Ishinggizni Ancha Qulaylashtiraman</p>
+            <div class="btn-group">
+                <a href="#projects" class="btn btn-primary">Loyihalarni ko'rish</a>
+                <a href="#contact" class="btn btn-secondary">Bog'lanish</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="stats">
+            <div class="stat-card">
+                <i class="fas fa-code" style="color: var(--red); font-size: 2rem;"></i>
+                <div class="stat-number">3+</div>
+                <div>Amaliy Loyiha</div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-rocket" style="color: var(--green); font-size: 2rem;"></i>
+                <div class="stat-number">100%</div>
+                <div>Responsive Dizayn</div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-heart" style="color: var(--aqua); font-size: 2rem;"></i>
+                <div class="stat-number">24/7</div>
+                <div>Qo'llab-quvvatlash</div>
+            </div>
+        </div>
+
+        <section id="projects">
+            <h2 class="section-title">Oxirgi <span>Loyihalar</span></h2>
+            <div class="projects-grid">
+              
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-calculator"></i></div>
+                    <h3>Interaktiv PHANTOM sayti </h3>
+                    <p>Foydalanuvchi qulay interfeys, klaviatura bilan ishlash va real-time hisoblashlar.</p>
+                    <div class="tags">
+                        <span class="tag-red">JavaScript</span>
+                        <span class="tag-green">HTML5/CSS3</span>
+                        <span class="tag-aqua">Responsive</span>
+                    </div>
+                    <a href="https://harkiniaaaaaaaan.github.io/mishinnaaaaaaa/" target="_blank" class="project-link">
+                        Ko'rish <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Green Food</h3>
+                    <p>Organik va sog‘lom ovqatlanish veb-sayti — zamonaviy va ekologik dizayn.</p>
+                    <div class="tags">
+                        <span class="tag-red">UI/UX</span>
+                        <span class="tag-green">Tailwind CSS</span>
+                        <span class="tag-aqua">Animatsiya</span>
+                    </div>
+                    <a href="https://harkiniaaaaaaaan.github.io/GASTROshef/" target="_blank" class="project-link">
+                        Ko'rish <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Sensorika AI</h3>
+                    <p>Sun'iy intellekt va neyrotarmoqlar haqida ta'lim platformasi.</p>
+                    <div class="tags">
+                        <span class="tag-red">AI/ML</span>
+                        <span class="tag-green">Vue.js</span>
+                        <span class="tag-aqua">API</span>
+                    </div>
+                    <a href="https://harkiniaaaaaaaan.github.io/sensorika-sayti/" target="_blank" class="project-link">
+                        Ko'rish <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-title">Texnologiya <span>to'plami</span></h2>
+            <div class="skills-grid">
+                <span class="skill">HTML5 / CSS3</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">Git / GitHub</span>
+                <span class="skill"> Dizayn</span>
+               
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">Bog'lanish <span>uchun</span></h2>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Ismingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Email manzil" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="4" id="message" placeholder="Xabaringiz..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Yuborish
+                    </button>
+                    <p id="formFeedback" style="margin-top: 1rem; text-align: center;"></p>
+                </form>
+            </div>
+
+        
+        </section>
+    </div>
+</main>
+
+<footer>
+    <p>© 2025 otabek komiljonov | Qora · Qizil · Yashil · Aqua ranglar palitrasi</p>
+</footer>
+
+<script src="js.js"></script>
+</body>
+</html>
